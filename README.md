@@ -80,4 +80,5 @@ Work on AI training and evaluation involving code generation, debugging, model b
 
 ## Let's Connect
 - [LinkedIn] www.linkedin.com/in/ritika-luthra
-- [Email] luthra.ritika03@gmail.com 
+- [Email] luthra.ritika03@gmail.com
+- [Phone] (516)738-1061
